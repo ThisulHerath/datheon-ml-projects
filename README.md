@@ -51,15 +51,19 @@ python -m pip install pandas scikit-learn seaborn matplotlib jupyter
 
 Open `task-1-iris-classification/iris_classification.ipynb`, select the `.venv` Python kernel, and run the cells from top to bottom. The notebook loads the CSV directly from the source link below, so an internet connection is needed for that step.
 
+## Task documentation
+
+- [Task 1: Iris Flower Classification](task-1-iris-classification/README.md)
+
 ## Repository structure
 
 ```text
 datheon-ml-projects/
 ├── README.md
 └── task-1-iris-classification/
+    ├── README.md
     └── iris_classification.ipynb
 ```
-
 ## Data source
 
 The notebook reads the Iris dataset from the [Seaborn data repository](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv).

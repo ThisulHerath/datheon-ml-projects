@@ -1,7 +1,7 @@
 # Machine Learning & Data Science Projects
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=900&color=4C78A8&center=true&vCenter=true&width=760&lines=Practical+machine+learning+with+Python;Classification+and+regression+case+studies;Iris+flowers+and+California+housing" alt="Animated headline: Python machine learning projects in classification and regression" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=900&color=4C78A8&center=true&vCenter=true&width=760&lines=Practical+machine+learning+with+Python;Classification+and+regression+case+studies;Iris,+California+housing,+and+customer+churn" alt="Animated headline: Python machine learning projects in classification, regression, and customer churn" />
   <br />
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white" alt="Python 3.14" />
   <img src="https://img.shields.io/badge/Scikit--learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
@@ -24,6 +24,12 @@ Predict census block-group median house values. Engineer household-level feature
 
 [Task 2 overview and results](task-2-housing-regression/README.md) · [Open notebook](task-2-housing-regression/housing_regression.ipynb)
 
+### Task 3 — Customer Churn Prediction
+
+Predict telecom customer churn and compare class-weighted Random Forest and XGBoost models. Evaluate ROC-AUC, churn precision and recall, confusion matrices, and feature importance.
+
+[Task 3 overview and results](task-3-customer-churn/README.md) · [Open notebook](task-3-customer-churn/customer_churn.ipynb)
+
 ## Getting started
 
 Requirements: Python 3.10 or newer, VS Code with the Python and Jupyter extensions, and an internet connection for downloading the datasets.
@@ -33,7 +39,7 @@ From this repository folder, create a virtual environment and install the librar
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install pandas scikit-learn seaborn matplotlib jupyter
+python -m pip install pandas scikit-learn seaborn matplotlib xgboost jupyter
 ```
 
 Open the notebook you want to run, select the `.venv` kernel, and execute its cells from top to bottom. The `.venv` folder is local to your machine and should not be uploaded to GitHub.
@@ -46,9 +52,12 @@ datheon-ml-projects/
 ├── task-1-iris-classification/
 │   ├── README.md
 │   └── iris_classification.ipynb
-└── task-2-housing-regression/
+├── task-2-housing-regression/
+│   ├── README.md
+│   └── housing_regression.ipynb
+└── task-3-customer-churn/
     ├── README.md
-    └── housing_regression.ipynb
+    └── customer_churn.ipynb
 ```
 
 ## Notes

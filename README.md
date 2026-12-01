@@ -1,7 +1,7 @@
 # Machine Learning & Data Science Projects
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=900&color=4C78A8&center=true&vCenter=true&width=760&lines=Practical+machine+learning+with+Python;Classification+and+regression+case+studies;Iris,+California+housing,+and+customer+churn" alt="Animated headline: Python machine learning projects in classification, regression, and customer churn" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=900&color=4C78A8&center=true&vCenter=true&width=760&lines=Practical+machine+learning+with+Python;Classification,+regression,+and+NLP;Iris,+housing,+churn,+and+review+sentiment" alt="Animated headline: Python projects in classification, regression, NLP, and review sentiment" />
   <br />
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white" alt="Python 3.14" />
   <img src="https://img.shields.io/badge/Scikit--learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
@@ -30,6 +30,12 @@ Predict telecom customer churn and compare class-weighted Random Forest and XGBo
 
 [Task 3 overview and results](task-3-customer-churn/README.md) · [Open notebook](task-3-customer-churn/customer_churn.ipynb)
 
+### Task 4 — Review Sentiment Classification
+
+Clean product and movie review text, transform it with TF-IDF, compare Multinomial Naive Bayes and Logistic Regression, and try custom reviews with a prediction helper.
+
+[Task 4 overview and results](task-4-sentiment-analysis/README.md) · [Open notebook](task-4-sentiment-analysis/sentiment_analysis.ipynb)
+
 ## Getting started
 
 Requirements: Python 3.10 or newer, VS Code with the Python and Jupyter extensions, and an internet connection for downloading the datasets.
@@ -39,7 +45,7 @@ From this repository folder, create a virtual environment and install the librar
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install pandas scikit-learn seaborn matplotlib xgboost jupyter
+python -m pip install pandas scikit-learn seaborn matplotlib xgboost nltk jupyter
 ```
 
 Open the notebook you want to run, select the `.venv` kernel, and execute its cells from top to bottom. The `.venv` folder is local to your machine and should not be uploaded to GitHub.
@@ -55,9 +61,15 @@ datheon-ml-projects/
 ├── task-2-housing-regression/
 │   ├── README.md
 │   └── housing_regression.ipynb
-└── task-3-customer-churn/
+├── task-3-customer-churn/
+│   ├── README.md
+│   └── customer_churn.ipynb
+└── task-4-sentiment-analysis/
     ├── README.md
-    └── customer_churn.ipynb
+    ├── data/
+    │   ├── sentiment_reviews.csv
+    │   └── uci_sentiment_reviews.csv
+    └── sentiment_analysis.ipynb
 ```
 
 ## Notes
